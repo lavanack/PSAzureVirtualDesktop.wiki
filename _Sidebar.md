@@ -1,1 +1,1 @@
-[Home](/)
+[Home](/lavanack/PSAzureVirtualDesktop/wiki)
