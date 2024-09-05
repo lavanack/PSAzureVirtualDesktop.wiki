@@ -1,10 +1,15 @@
 [Home](Home)
 
-### HostPool PowerShell Classes
+### [HostPool PowerShell Classes and Enumerations](HostPool-PowerShell-Classes)
 
-- [HostPool](HostPool-PowerShell-Classes#hostpool-powershell-class-base-class)
-- [PooledHostPool](HostPool-PowerShell-Classes#pooledhostpool-powershell-class)
-- [PersonalHostPool](HostPool-PowerShell-Classes#personalhostpool-powershell-class)
+- Enumerations
+  - [IdentityProvider](HostPool-PowerShell-Classes#identityprovider)
+  - [HostPoolType](HostPool-PowerShell-Classes#hostpooltype)
+  - [DiffDiskPlacement](HostPool-PowerShell-Classes#identityprovider)
+- Classes
+  - [HostPool](HostPool-PowerShell-Classes#hostpool-powershell-class-base-class)
+  - [PooledHostPool](HostPool-PowerShell-Classes#pooledhostpool-powershell-class)
+  - [PersonalHostPool](HostPool-PowerShell-Classes#personalhostpool-powershell-class)
 
 ### Public/Exported Functions
 
