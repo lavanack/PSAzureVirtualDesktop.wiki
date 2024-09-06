@@ -219,12 +219,15 @@ The following properties are set by default and the following methods are called
 #### PooledHostPool PowerShell Class > Examples
 
 ```PowerShell
-#Deploy a Pooled HostPool with 3 (default value) Session Hosts (AD Domain joined) with FSLogix
-$hostPool = [PooledHostPool]::new($HostPoolSessionCredentialKeyVault)
-#Deploy a Pooled HostPool with 3 (default value) Session Hosts (Azure AD/Microsoft Entra ID joined) with FSLogix
-$hostPool = [PooledHostPool]::new($HostPoolSessionCredentialKeyVault).SetIdentityProvider([IdentityProvider]::MicrosoftEntraID)
-#Deploy a Pooled HostPool with 3 (default value) Session Hosts (Azure AD/Microsoft Entra ID joined and enrolled with Intune) with FSLogix
-$hostPool = [PooledHostPool]::new($HostPoolSessionCredentialKeyVault).EnableIntune()
+# Use case 1: Deploy a Pooled HostPool with 3 (default value) Session Hosts (AD Domain joined) with FSLogix
+$HostPool = [PooledHostPool]::new($HostPoolSessionCredentialKeyVault)
+# Use case 2: Deploy a Pooled HostPool with 3 (default value) Session Hosts (AD Domain joined) with FSLogix, Ephemeral OS Disk (ResourceDisk mode) and a Standard_DS3_v2 size (compatible with Ephemeral OS Disk)
+$HostPool = [PooledHostPool]::new($HostPoolSessionCredentialKeyVault).SetVMSize('Standard_D8ds_v5').EnableEphemeralOSDisk([DiffDiskPlacement]::ResourceDisk)
+# Use case 3: Deploy a Pooled HostPool with 3 (default value) Session Hosts (Azure AD/Microsoft Entra ID joined) with FSLogix and Spot Instance VMs and setting the LoadBalancer Type to DepthFirst
+$HostPool = [PooledHostPool]::new($HostPoolSessionCredentialKeyVault).SetIdentityProvider([IdentityProvider]::MicrosoftEntraID).EnableSpotInstance().SetLoadBalancerType([Microsoft.Azure.PowerShell.Cmdlets.DesktopVirtualization.Support.LoadBalancerType]::DepthFirst)
+# Use case 4: Deploy a Pooled HostPool with 3 (default value) Session Hosts (Azure AD/Microsoft Entra ID joined, enrolled with Intune) with FSLogix and a Scaling Plan
+$HostPool = [PooledHostPool]::new($HostPoolSessionCredentialKeyVault).EnableIntune().EnableScalingPlan()
+
 ```
 
 ### PersonalHostPool PowerShell Class
@@ -272,9 +275,9 @@ The following properties are set by default and the following methods are called
 #### PersonalHostPool PowerShell Class > Examples
   
   ```PowerShell
-  # Deploy a Personal HostPool with 4 Session Hosts (AD Domain joined and without FSLogix and MSIX - Not necessary for Personal Desktops)
-    $hostPool = [PersonalHostPool]::new($KeyVault).SetVMNumberOfInstances(4)
-  # Deploy a Personal HostPool with 3 (default value) Session Hosts (Azure AD/Microsoft Entra ID joined and without FSLogix and MSIX - Not necessary for Personal Desktops)
-  $hostPool = [PersonalHostPool]::new($KeyVault).SetIdentityProvider([IdentityProvider]::MicrosoftEntraID).EnableHibernation()
+# Use case 1: Deploy a Personal HostPool with 2 Session Hosts (AD Domain joined and without FSLogix and MSIX - Not necessary for Personal Desktops) 
+$HostPool = [PersonalHostPool]::new($HostPoolSessionCredentialKeyVault).SetVMNumberOfInstances(2)
+# Use case 2: Deploy a Personal HostPool with 3 (default value) Session Hosts (Azure AD/Microsoft Entra ID joined and without FSLogix and MSIX - Not necessary for Personal Desktops), Hibernation enabled and a Scaling Plan 
+$HostPool = [PersonalHostPool]::new($HostPoolSessionCredentialKeyVault).SetIdentityProvider([IdentityProvider]::MicrosoftEntraID).EnableHibernation().EnableScalingPlan()
   ```
   
