@@ -36,7 +36,6 @@ The following Powershell functions are listed in the alphabetical order.
 - [Restart-PsAvdSessionHost](Restart-PsAvdSessionHost)
 - [Set-PsAvdMgBetaUsersGroupLicense](Set-PsAvdMgBetaUsersGroupLicense)
 - [Start-MicrosoftEntraIDConnectSync](Start-MicrosoftEntraIDConnectSync)
-- [Sync-IntuneSessionHostViaCmdlet](Sync-IntuneSessionHostViaCmdlet)
 - [Test-Domaincontroller](Test-Domaincontroller)
 - [Test-PsAvdKeyVaultNameAvailability](Test-PsAvdKeyVaultNameAvailability)
 - [Test-PsAvdStorageAccountNameAvailability](Test-PsAvdStorageAccountNameAvailability)
@@ -45,4 +44,4 @@ The following Powershell functions are listed in the alphabetical order.
 ### Helpers Functions
 
 >[!NOTE]
-Some helpers functions are also available but I won't list them here for the moement. You can find them in the module code.
+Some helpers functions are also available but I won't list them here for the moment. You can find them in the module code.

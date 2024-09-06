@@ -129,21 +129,21 @@ The following properties are set by default and the following methods are called
 - BuildAzureEphemeralOsDiskSkuHashtable([String] $Location, [uint16]$OSImageSizeInGB): This static method builds the AzEphemeralOsDiskSkuHT hashtable that maps Azure Location to a list of Azure VM SKUs in this location enabling for a such feature (The OSImageSizeInGB is considered for listing the Azure VM SKUs).
 - GetAzureEphemeralOsDiskSku(): This static method returns all Azure VM SKUs that support the OS Ephemeral Disk feature. The [HostPool]::VMProfileOsdiskSizeGb value is used to filter the Azure VM SKUs.
 - Init([Object] $KeyVault, [string] $SubnetId): This method is called by the constructors for setting HostPool properties.
-- GetAzAvdWorkSpaceName(): Gets the related Azure AVD WorkSpace Name
-- GetAzAvdScalingPlanName(): Gets the related Azure AVD Scaling Plan Name
-- GetLogAnalyticsWorkSpaceName(): Gets the related Azure Log Analytics WorkSpace Name
+- GetAzAvdWorkSpaceName(): Gets the related Azure AVD WorkSpace Name. The naming convention is "ws-<HostPool Name>".
+- GetAzAvdScalingPlanName(): Gets the related Azure AVD Scaling Plan Name. The naming convention is "sp-<HostPool Name>".
+- GetLogAnalyticsWorkSpaceName(): Gets the related Azure Log Analytics WorkSpace Name. The naming convention is "log-<HostPool Name>".
 - GetPropertyForJSON(): Returns some properties of the class used to export the object in a JSON structure and stored in a dedicated file if needed.
-- GetResourceGroupName(): Gets the related Azure resource group name
-- GetKeyVaultName(): Gets the related Azure key vault name
-- SetVMNumberOfInstances([int]): Set the number of VMs in the HostPool
+- GetResourceGroupName(): Gets the related Azure resource group name. The naming convention is "rg-<HostPool Name>".
+- GetKeyVaultName(): Gets the related Azure key vault name. The naming convention is "kv-<HostPool Name>".
+- SetVMNumberOfInstances([uint16] $VMNumberOfInstances): Set the number of VMs in the HostPool
 - DisableIntune(): Disable Intune registration for the session hosts
 - EnableIntune(): Enable Intune registration for the session hosts
 - IsIntuneEnrolled(): Check if the session hosts are registered as Intune devices (returns a boolean value)
-- DisableScalingPlan: Disable the Scaling Plan for the HostPool
+- DisableScalingPlan(): Disable the Scaling Plan for the HostPool
 - EnableScalingPlan(): Enable the Scaling Plan for the HostPool
-- DisableSpotInstance: Disable Spot VMs for the session hosts
+- DisableSpotInstance(): Disable Spot VMs for the session hosts
 - EnableSpotInstance(): Enable Spot VMs for the session hosts
-- DisableEphemeralOSDisk: Disable the OS Ephemeral Disk for the session hosts
+- DisableEphemeralOSDisk(): Disable the OS Ephemeral Disk for the session hosts
 - EnableEphemeralOSDisk([DiffDiskPlacement] $DiffDiskPlacement): Enable the OS Ephemeral Disk for the session hosts. The parameter is the type of OS Ephemeral Disk (ResourceDisk or CacheDisk) from the [DiffDiskPlacement](#diffdiskplacement) enum.
 - RefreshNames(): hidden method overwritten by the child classes to refresh the Name and NamePrefix properties based on the properties of the child class.
 - IsMicrosoftEntraIdJoined(): Check if the HostPool is Azure AD/Microsoft Entra ID joined (returns a boolean value)
