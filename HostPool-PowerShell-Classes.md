@@ -273,7 +273,7 @@ The following properties are set by default and the following methods are called
   
   ```PowerShell
   # Deploy a Personal HostPool with 4 Session Hosts (AD Domain joined and without FSLogix and MSIX - Not necessary for Personal Desktops)
-    $hostPool = [PersonalHostPool]::new($KeyVault).SetVMNumberOfInstances(4)
+  $hostPool = [PersonalHostPool]::new($KeyVault).SetVMNumberOfInstances(4)
   # Deploy a Personal HostPool with 3 (default value) Session Hosts (Azure AD/Microsoft Entra ID joined and without FSLogix and MSIX - Not necessary for Personal Desktops)
   $hostPool = [PersonalHostPool]::new($KeyVault).SetIdentityProvider([IdentityProvider]::MicrosoftEntraID).EnableHibernation()
   ```
