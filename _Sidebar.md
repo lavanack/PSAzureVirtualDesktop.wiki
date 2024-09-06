@@ -13,31 +13,34 @@
 
 ### Public/Exported Functions
 
+>[!NOTE]
+The following Powershell functions are listed in the alphabetical order.
+
 - [Connect-PsAvdAzure](Connect-PsAvdAzure)
 - [Get-AzVMCompute](Get-AzVMCompute)
+- [Get-ModuleBase](Get-ModuleBase)
+- [Get-PsAvdFSLogixProfileShare](Get-PsAvdFSLogixProfileShare)
+- [Get-PsAvdLatestOperationalInsightsData](Install-PsAvdFSLogixGpoSettings)
+- [Get-PsAvdMSIXProfileShare](Get-PsAvdMSIXProfileShare)
 - [Install-PsAvdAvdGpoSettings](Install-PsAvdAvdGpoSettings)
 - [Install-PsAvdFSLogixGpoSettings](Install-PsAvdFSLogixGpoSettings)
-- [Get-PsAvdLatestOperationalInsightsData](Install-PsAvdFSLogixGpoSettings)
+- [Invoke-PsAvdErrorLogFilePester](Invoke-PsAvdErrorLogFilePester)
+- [New-AzureComputeGallery](New-AzureComputeGallery)
 - [New-PsAvdHostPoolBackup](New-PsAvdHostPoolBackup)
+- [New-PsAvdHostPoolSessionHostCredentialKeyVault](New-PsAvdHostPoolSessionHostCredentialKeyVault)
 - [New-PsAvdHostPoolSetup](New-PsAvdHostPoolSetup)
 - [New-PsAvdRdcMan](New-PsAvdRdcMan)
-- [Get-PsAvdFSLogixProfileShare](Get-PsAvdFSLogixProfileShare)
-- [Get-PsAvdMSIXProfileShare](Get-PsAvdMSIXProfileShare)
 - [New-PsAvdScalingPlan](New-PsAvdScalingPlan)
-- [New-PsAvdHostPoolSessionHostCredentialKeyVault](New-PsAvdHostPoolSessionHostCredentialKeyVault)
-- [New-AzureComputeGallery](New-AzureComputeGallery)
 - [Register-PsAvdRequiredResourceProvider](Register-PsAvdRequiredResourceProvider)
 - [Remove-PsAvdHostPoolSetup](Remove-PsAvdHostPoolSetup)
 - [Restart-PsAvdSessionHost](Restart-PsAvdSessionHost)
 - [Set-PsAvdMgBetaUsersGroupLicense](Set-PsAvdMgBetaUsersGroupLicense)
 - [Start-MicrosoftEntraIDConnectSync](Start-MicrosoftEntraIDConnectSync)
+- [Sync-IntuneSessionHostViaCmdlet](Sync-IntuneSessionHostViaCmdlet)
+- [Test-Domaincontroller](Test-Domaincontroller)
 - [Test-PsAvdKeyVaultNameAvailability](Test-PsAvdKeyVaultNameAvailability)
 - [Test-PsAvdStorageAccountNameAvailability](Test-PsAvdStorageAccountNameAvailability)
-- [Test-Domaincontroller](Test-Domaincontroller)
 - [Update-PsAvdMgBetaUserUsageLocation](Update-PsAvdMgBetaUserUsageLocation)
-- [Sync-IntuneSessionHostViaCmdlet](Sync-IntuneSessionHostViaCmdlet)
-- [Get-ModuleBase](Get-ModuleBase)
-- [Invoke-PsAvdErrorLogFilePester](Invoke-PsAvdErrorLogFilePester)
 
 ### Helpers Functions
 
