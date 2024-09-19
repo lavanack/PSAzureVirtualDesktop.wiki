@@ -17,8 +17,6 @@
 The following Powershell functions are listed in the alphabetical order.
 
 - [Connect-PsAvdAzure](Connect-PsAvdAzure)
-- [Get-AzVMCompute](Get-AzVMCompute)
-- [Get-ModuleBase](Get-ModuleBase)
 - [Get-PsAvdFSLogixProfileShare](Get-PsAvdFSLogixProfileShare)
 - [Get-PsAvdLatestOperationalInsightsData](Install-PsAvdFSLogixGpoSettings)
 - [Get-PsAvdMSIXProfileShare](Get-PsAvdMSIXProfileShare)
@@ -41,7 +39,31 @@ The following Powershell functions are listed in the alphabetical order.
 - [Test-PsAvdStorageAccountNameAvailability](Test-PsAvdStorageAccountNameAvailability)
 - [Update-PsAvdMgBetaUserUsageLocation](Update-PsAvdMgBetaUserUsageLocation)
 
-### Helpers Functions
+### Helpers/Non-Exported Functions
 
 >[!NOTE]
-Some helpers functions are also available but I won't list them here for the moment. You can find them in the module code.
+The following Powershell functions are listed in the alphabetical order.
+
+- [Add-PsAvdCategoryFullPath](Add-PsAvdCategoryFullPath)
+- [Add-PsAvdSessionHost] (Add-PsAvdSessionHost)
+- [Copy-PsAvdMSIXDemoAppAttachPackage](Copy-PsAvdMSIXDemoAppAttachPackage)
+- [Copy-PsAvdMSIXDemoPFXFile](Copy-PsAvdMSIXDemoPFXFile)
+- [Get-AzVMCompute](Get-AzVMCompute)
+- [Get-CallerPreference](Get-CallerPreference)
+- [Get-MgGraphObject](Get-MgGraphObject)
+- [Get-ModuleBase](Get-ModuleBase)
+- [Get-PsAvdGroupPolicyDefinitionPresentationViaCmdlet](Get-PsAvdGroupPolicyDefinitionPresentationViaCmdlet)
+- [Get-PsAvdGroupPolicyDefinitionPresentationViaGraphAPI](Get-PsAvdGroupPolicyDefinitionPresentationViaGraphAPI)
+- [Get-PsAvdNextSessionHostName](Get-PsAvdNextSessionHostName)
+- [Grant-PsAvdADJoinPermission](Grant-PsAvdADJoinPermission)
+- [Import-PsAvdWorkbook](Import-PsAvdWorkbook)
+- [Invoke-PsAvdErrorLogFilePester](Invoke-PsAvdErrorLogFilePester)
+- [New-PsAvdMFAForAllUsersConditionalAccessPolicy](New-PsAvdMFAForAllUsersConditionalAccessPolicy)
+- [New-PsAvdNoMFAUserEntraIDGroup](New-PsAvdNoMFAUserEntraIDGroup)
+- [New-PsAvdSessionHost](New-PsAvdSessionHost)
+- [New-RandomPassword](New-RandomPassword)
+- [Set-AdminConsent](Set-AdminConsent)
+- [Set-PsAvdGPRegistryValue](Set-PsAvdGPRegistryValue)
+- [Update-PsAvdMgBetaPolicyMobileDeviceManagementPolicy](Update-PsAvdMgBetaPolicyMobileDeviceManagementPolicy)
+- [Wait-PsAvdRunPowerShell](Wait-PsAvdRunPowerShell)
+- [Wait-PSSession](Wait-PSSession)
