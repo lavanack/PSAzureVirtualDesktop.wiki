@@ -2,7 +2,7 @@
 
 <sup>*PSAzureVirtualDesktop v1.0.0*</sup>
 
-Here you'll find all the information you need to use PSAzureVirtualDesktop DSC resources, including details on available Powershell classes and functions, current capabilities, and known issues, as well as information to help you deploy a proof of desktop Azure virtual. Concept thanks to PSAzureVirtualDesktop.
+Here you'll find all the information you need to use the PSAzureVirtualDesktop Powershell module, including details on available PowerShell classes and functions, current capabilities, and known issues, as well as information to help you deploy a proof of desktop Azure virtual. Concept thanks to PSAzureVirtualDesktop.
 
 Please leave comments, feature requests, and bug reports in then
 [issues section](/lavanack/PSAzureVirtualDesktop/issues) for this module.
