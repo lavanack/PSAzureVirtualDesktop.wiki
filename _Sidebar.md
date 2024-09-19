@@ -1,6 +1,6 @@
-[Home](Home)
+# [Home](Home)
 
-### [HostPool PowerShell Classes and Enumerations](HostPool-PowerShell-Classes)
+## [HostPool PowerShell Classes and Enumerations](HostPool-PowerShell-Classes)
 
 - Enumerations
   - [IdentityProvider](HostPool-PowerShell-Classes#identityprovider)

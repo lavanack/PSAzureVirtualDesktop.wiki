@@ -132,12 +132,12 @@ The following properties are set by default and the following methods are called
 - UseKeyVaultForStorageAccountKey([boolean] $UseKeyVaultForStorageAccountKey): This static method sets the _UseKeyVaultForStorageAccountKey property to the value of the specified parameter.
 - GetAzureEphemeralOsDiskSku(): This static method returns all Azure VM SKUs that support the OS Ephemeral Disk feature. The [HostPool]::VMProfileOsdiskSizeGb value is used to filter the Azure VM SKUs.
 - Init([Object] $KeyVault, [string] $SubnetId): This method is called by the constructors for setting HostPool properties.
-- GetAzAvdWorkSpaceName(): Gets the related Azure AVD WorkSpace Name. The naming convention is "ws-<HostPool Name>".
-- GetAzAvdScalingPlanName(): Gets the related Azure AVD Scaling Plan Name. The naming convention is "sp-<HostPool Name>".
-- GetLogAnalyticsWorkSpaceName(): Gets the related Azure Log Analytics WorkSpace Name. The naming convention is "log-<HostPool Name>".
+- GetAzAvdWorkSpaceName(): Gets the related Azure AVD WorkSpace Name. The naming convention is "ws-\<HostPool Name\>".
+- GetAzAvdScalingPlanName(): Gets the related Azure AVD Scaling Plan Name. The naming convention is "sp-\<HostPool Name\>".
+- GetLogAnalyticsWorkSpaceName(): Gets the related Azure Log Analytics WorkSpace Name. The naming convention is "log-\<HostPool Name\>".
 - GetPropertyForJSON(): Returns some properties of the class used to export the object in a JSON structure and stored in a dedicated file if needed.
-- GetResourceGroupName(): Gets the related Azure resource group name. The naming convention is "rg-<HostPool Name>".
-- GetKeyVaultName(): Gets the related Azure key vault name. The naming convention is "kv-<HostPool Name>".
+- GetResourceGroupName(): Gets the related Azure resource group name. The naming convention is "rg-\<HostPool Name\>".
+- GetKeyVaultName(): Gets the related Azure key vault name. The naming convention is "kv-\<HostPool Name\>".
 - SetVMNumberOfInstances([uint16] $VMNumberOfInstances): Set the number of VMs in the HostPool
 - DisableIntune(): Disable Intune registration for the session hosts
 - EnableIntune(): Enable Intune registration for the session hosts
