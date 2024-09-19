@@ -45,7 +45,7 @@ The following Powershell functions are listed in the alphabetical order.
 The following Powershell functions are listed in the alphabetical order.
 
 - [Add-PsAvdCategoryFullPath](Add-PsAvdCategoryFullPath)
-- [Add-PsAvdSessionHost] (Add-PsAvdSessionHost)
+- [Add-PsAvdSessionHost](Add-PsAvdSessionHost)
 - [Copy-PsAvdMSIXDemoAppAttachPackage](Copy-PsAvdMSIXDemoAppAttachPackage)
 - [Copy-PsAvdMSIXDemoPFXFile](Copy-PsAvdMSIXDemoPFXFile)
 - [Get-AzVMCompute](Get-AzVMCompute)
