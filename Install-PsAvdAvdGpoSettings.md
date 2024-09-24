@@ -8,7 +8,7 @@
 
 ## Description
 
-This function downloads (from <https://aka.ms/avdgpo>) and installs  the AVD GPO settings (ADML and ADMX files) into the local PolicyDefinitions folder of the Domain Controller (from which the function is executed).
+This function downloads (from <https://aka.ms/avdgpo>) and installs the AVD GPO settings (ADML and ADMX files) into the local PolicyDefinitions folder of the Domain Controller (from which the function is executed).
 
 ## Examples
 

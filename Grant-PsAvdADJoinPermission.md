@@ -10,7 +10,7 @@
 
 ## Description
 
-This function gives the required AD permission to the given account to add computer in the ActiveDirectory. If the given user does not exist it is created.
+This function gives the required AD permission to the given account to add computers in the ActiveDirectory. If the given user does not exist it is created.
 
 ## Examples
 

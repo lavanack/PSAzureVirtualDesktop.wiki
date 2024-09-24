@@ -16,7 +16,7 @@ Script module functions do not automatically inherit their caller's variables, b
 > More details on:
 >
 > - <https://github.com/sdoubleday/GetCallerPreference/blob/master/GetCallerPreference>.
->- <https://www.powershellgallery.com/packages/AsgGroup/2.0.6/Content/Private%5CGet-CallerPreference.ps1>
+> - <https://www.powershellgallery.com/packages/AsgGroup/2.0.6/Content/Private%5CGet-CallerPreference.ps1>
 
 ## Examples
 

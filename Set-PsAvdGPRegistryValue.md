@@ -13,7 +13,7 @@
 
 ## Description
 
-This function sets a GPO registry value and was only created because sometimes Set-GPRegistryValue returns "Access Denied" so I implemented a retry.
+This function sets a GPO registry value and was only created because sometimes Set-GPRegistryValue returns "Access Denied" so I implemented a retry policy with this function.
 
 ## Examples
 

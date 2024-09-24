@@ -9,7 +9,7 @@
 
 ## Description
 
-This function *serializes* the given `HostPool` instances (by calling the  { `GetPropertyForJSON` method on each given `HostPool` instance) and store the result in a JSON file in the given `Directory`. The backup file naming convention is HostPool_yyyyMMddHHmmss (where yyyyMMddHHmmss represents the current date and time).
+This function *serializes* the given `HostPool` instances (by calling the  { `GetPropertyForJSON` method on each given `HostPool` instance) and stores the result in a JSON file in the given `Directory`. The backup file naming convention is HostPool_yyyyMMddHHmmss (where yyyyMMddHHmmss represents the current date and time).
 
 ## Examples
 

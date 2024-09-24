@@ -4,13 +4,14 @@
 
 | Parameter | DataType | Description | Default Value |
 | --- | --- | --- |--- |
-| **GroupPolicyDefinition** | object[] | The HostPool instances (From the `HostPool` PowerShell class). | |
+| **GroupPolicyDefinition** | object[] | The Group Policy Definition | |
 
 ## Description
 
 This function returns all group policy definition presentations for the given group policy definitions by using the Microsoft Graph API cmdlets
+
 > [!NOTE]
-> The [Get-PsAvdGroupPolicyDefinitionPresentationViaGraphAPI](Get-PsAvdGroupPolicyDefinitionPresentationViaGraphAPI) is doing the same job but using the Get-MgBeta* cmdlets
+> The [Get-PsAvdGroupPolicyDefinitionPresentationViaCmdlet](Get-PsAvdGroupPolicyDefinitionPresentationViaCmdlet) is doing the same job but using the Microsoft Graph API.
 
 ## Examples
 

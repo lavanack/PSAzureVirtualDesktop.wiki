@@ -12,7 +12,7 @@
 
 This function creates or updates (if existing) a new conditional access policy to exclude some users from MFA.
 > [!NOTE]
-> The "No-MFA Users" group (or whatever the `ExcludeGroupName` is) will host the Service Principal used by the FSLogix file share as explained on <https://learn.microsoft.com/en-us/azure/storage/files/storage-files-identity-auth-hybrid-identities-enable?tabs=azure-portal%2Cintune#disable-multifactor-authentication-on-the-storage-account>
+> The "No-MFA Users" group (or whatever the `ExcludeGroupName` is) will host the Service Principal used by the FSLogix file shares as explained on <https://learn.microsoft.com/en-us/azure/storage/files/storage-files-identity-auth-hybrid-identities-enable?tabs=azure-portal%2Cintune#disable-multifactor-authentication-on-the-storage-account>
 
 ## Examples
 

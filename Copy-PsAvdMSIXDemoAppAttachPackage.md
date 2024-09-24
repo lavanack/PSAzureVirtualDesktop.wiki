@@ -8,7 +8,7 @@
 
 ## Description
 
-This function copies the MSIX AppAttach packages (*.vhd) from <https://github.com/lavanack/laurentvanacker.com/tree/master/Azure/Azure%20Virtual%20Desktop/MSIX/MSIX>  to the given destination.
+This function copies the MSIX AppAttach packages (*.vhd) from <https://github.com/lavanack/laurentvanacker.com/tree/master/Azure/Azure%20Virtual%20Desktop/MSIX/MSIX> to the given destination.
 
 ## Examples
 

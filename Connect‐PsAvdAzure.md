@@ -6,7 +6,7 @@ None
 
 ## Description
 
-This function connects to the Azure environment and give access to  Microsoft Graph.
+This function connects to the Azure environment and gives access to  Microsoft Graph if not already connected.
 
 ## Examples
 

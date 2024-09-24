@@ -4,7 +4,7 @@
 
 | Parameter | DataType | Description | Default Value |
 | --- | --- | --- | --- |
-| **Location** | [string] | The Azure Compute Gallery primary location | EastUS |
+| **Location** | string | The Azure Compute Gallery primary location | EastUS |
 | **targetRegions** | [string[]] | The target regions where the distributed Image Version is going to be replicated to | Location, "EastUS2" |
 | **ReplicaCount** | int | The replica number | 1 |
 

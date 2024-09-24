@@ -23,6 +23,9 @@
 | **HibernationEnabled** | Switch | Indicates if the VM can be hibernated (incompatible with Spot intance VMS)) | |
 | **Intune** | Switch | Indicates if the VM must be Intune managed | |
 
+> [!NOTE]
+> The VMSourceImageId and ImagePublisherName/ImageOffer/ImageSku parameters are mutually exclusive (different ParameterSets).
+
 ## Description
 
 This function creates a new Azure VM and adds it either to Entra ID or ActiveDirectory and as member of the given HostPool.

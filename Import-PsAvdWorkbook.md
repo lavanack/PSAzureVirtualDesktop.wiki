@@ -6,7 +6,7 @@ None
 
 ## Description
 
-This function add some useful Azure Virtual Desktop Workbooks :
+This function adds some useful Azure Virtual Desktop Workbooks :
 
 - Deep Insights Workbook - AVD Accelerator: <https://raw.githubusercontent.com/Azure/avdaccelerator/main/workload/workbooks/deepInsightsWorkbook/deepInsights.workbook>
 - Windows Virtual Desktop Workbook - Billy York: <https://raw.githubusercontent.com/scautomation/WVD-Workbook/master/galleryTemplate/template.json>"

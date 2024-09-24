@@ -19,7 +19,7 @@ Updating the usage location only for users without an usage location.
 Update-PsAvdMgBetaUserUsageLocation -UsageLocation "FR"
 ```
 
-### Example
+### Example 2
 
 Updating the usage location only for <b>all</b> users.
 

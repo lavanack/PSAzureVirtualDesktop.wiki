@@ -8,7 +8,7 @@
 
 ## Description
 
-This function gets the latest HeartBeat, Performance Counter and Event Log entry sent per Computer. The data is retrieved from the dedicated Azure Log Analytics workspaces (one per `HostPool` PowerShell class instance)is retrieved from the `Heartbeat`, `Perf` and `Event` tables. It is only used for manual checking after a deployment.
+This function gets the latest HeartBeat, Performance Counter and Event Log entry sent per Computer. The data is retrieved from the dedicated Azure Log Analytics workspaces (one per `HostPool` PowerShell class instance) and from the `Heartbeat`, `Perf` and `Event` tables. It is only used for manual checking after a deployment.
 
 ## Examples
 

@@ -10,13 +10,13 @@
 
 ## Description
 
-This function creates a new key vault for storing the credentials that will be used by session hosts for the  local administrator and for the AD join in the given Azure location.
+This function creates a new key vault for storing the credentials that will be used by session hosts for the  local administrator and for the AD join in the given Azure location. The key vault is secured with a private endpoint.
 
 ## Examples
 
 ### Example 1
 
-Creates a new key vault for storing the credentials that will be used by session hosts for the  local administrator and for the AD join in the default Azure location (ie. "EastUs").
+Creates a new key vault for storing the credentials that will be used by session hosts for the local administrator and for the AD join in the default Azure location (ie. "EastUs").
 
 ```powershell
 New-PsAvdHostPoolSessionHostCredentialKeyVault -LocalAdminCredential $LocalAdminCredential -ADJoinCredential $ADJoinCredential

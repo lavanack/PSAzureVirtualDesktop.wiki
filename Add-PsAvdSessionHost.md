@@ -24,10 +24,13 @@
 | **HibernationEnabled** | Switch | Indicates if the VM can be hibernated (incompatible with Spot intance VMS)) | |
 | **Intune** | Switch | Indicates if the VM must be Intune managed | |
 
+> [!NOTE]
+> The VMSourceImageId and ImagePublisherName/ImageOffer/ImageSku parameters are mutually exclusive (different ParameterSets).
+
 ## Description
 
-This function adds new Azure VM (either Entra ID joined or ActiveDirectory joined) as member of the given HostPool.
-This function calls the [Add-PsAvdSessionHost](Add-PsAvdSessionHost) function.
+This function adds new Azure VM (either Entra ID or ActiveDirectory joined) as member of the given HostPool.
+This function calls the [New-PsAvdSessionHost](New-PsAvdSessionHost) function.
 
 ## Examples
 
