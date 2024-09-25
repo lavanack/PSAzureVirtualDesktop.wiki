@@ -159,7 +159,7 @@ The following properties are set by default and the following methods are called
 - SetVMSourceImageId([string] $VMSourceImageId): Sets the Azure VM Source Image Id from an Azure Compute Gallery
 
 > [!IMPORTANT]
-> Except for the static Build*and Is* methods and the constructors, all the methods returns the HostPool object to allow chaining. For instance :
+> Except for the static Build* and Is* methods and the constructors, all the methods returns the HostPool object to allow chaining. For instance :
 >
 > ```PowerShell
 > $hostPool = [HostPool]::new($keyVault).SetVMNumberOfInstances(5).EnableIntune()
