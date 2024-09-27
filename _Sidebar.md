@@ -1,5 +1,10 @@
 # [Home](Home)
 
+## Covered Identity Providers and Scenarios
+
+- [Entra ID](Entra-ID)
+- [Active Directory Domain Services](Active-Directory-Domain-Services)
+
 ## [HostPool PowerShell Classes and Enumerations](HostPool-PowerShell-Classes)
 
 - Enumerations
