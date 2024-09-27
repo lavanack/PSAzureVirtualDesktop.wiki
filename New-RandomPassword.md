@@ -8,7 +8,7 @@
 | **maxLength** | int | The maximum length for the generated password | 12 |
 | **nonAlphaChars** | int | The number of non-Alphabet characters to include | 3 |
 | **AsSecureString** | Switch | Indicates if the returned value must be a SecureString | |
-| **ClipBoard** | Switch |  | Copies the cleartext value of the password in the clipboard |
+| **ClipBoard** | Switch | Copies the cleartext value of the password in the clipboard | | 
 
 ## Description
 
