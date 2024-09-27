@@ -98,7 +98,7 @@ This is the Base class for the PooledHostPool and PersonalHostPool PowerShell cl
 - AzLocationShortNameHT: This static member is a hashtable that maps Azure Location to a 2 or 3-letter Azure location code. It is used to generate the HostPool Name based on the Azure Location. This hashtable is set (via the hidden static BuildAzureLocationSortNameHashtable method) during the first instanciation of an object of the HostPool class. The Key is the Azure Location name (in one word) and the Value is an object with some properties including the Azure location shortname.
 - AzEphemeralOsDiskSkuHT: This static member is a hashtable that maps an Azure location to the Ephemeral OS Disk SKUs allowed in this Azure location. This hashtable is set (via the hidden static BuildAzureEphemeralOsDiskSkuHashtable method) during the first instanciation of an object of the HostPool class. The Key is the Azure Location and the Value is the Azure VM SKUs in this location enabling for a such feature (The VMProfileOsdiskSizeGb is considered for listing the Azure VM SKUs).
 - VMProfileOsdiskSizeGb: This static member is the size of the OS disk in GB (Default Value: `127`)
-- _UseKeyVaultForStorageAccountKey: This static member is a boolean to indicate if the Storage Account Key is stored in the KeyVault. The default value is `$false`. Is mainly for internal MCAPS Microsoft subscription and to be compliant with the Secure Future Initiative (SFI) applied in September 2024 (when setting the value to `$true`).
+- UseKeyVaultForStorageAccountKey_: This static member is a boolean to indicate if the Storage Account Key is stored in the KeyVault. The default value is `$false`. Is mainly for internal MCAPS Microsoft subscription and to be compliant with the Secure Future Initiative (SFI) applied in September 2024 (when setting the value to `$true`).
 
 > [!NOTE]
 > cf. <https://github.com/microsoft/CloudAdoptionFramework/tree/master/ready/AzNamingTool> for more details about Azure Naming Convention
@@ -128,8 +128,8 @@ The following properties are set by default and the following methods are called
 
 - BuildAzureLocationSortNameHashtable(): This static method builds the AzLocationShortNameHT hashtable that maps Azure Location to a 3 or 4-letter Azure location code. It is used to generate the HostPool Name and NamePrefix based on the Azure Location.
 - BuildAzureEphemeralOsDiskSkuHashtable([String] $Location, [uint16]$OSImageSizeInGB): This static method builds the AzEphemeralOsDiskSkuHT hashtable that maps Azure Location to a list of Azure VM SKUs in this location enabling for a such feature (The OSImageSizeInGB is considered for listing the Azure VM SKUs).
-- UseKeyVaultForStorageAccountKey(): This static method sets the _UseKeyVaultForStorageAccountKey property to `$true` to store the Storage Account Key in the KeyVault.
-- UseKeyVaultForStorageAccountKey([boolean] $UseKeyVaultForStorageAccountKey): This static method sets the _UseKeyVaultForStorageAccountKey property to the value of the specified parameter.
+- UseKeyVaultForStorageAccountKey(): This static method sets the UseKeyVaultForStorageAccountKey_ property to `$true` to store the Storage Account Key in the KeyVault.
+- UseKeyVaultForStorageAccountKey([boolean] $UseKeyVaultForStorageAccountKey): This static method sets the UseKeyVaultForStorageAccountKey_ property to the value of the specified parameter.
 - GetAzureEphemeralOsDiskSku(): This static method returns all Azure VM SKUs that support the OS Ephemeral Disk feature. The [HostPool]::VMProfileOsdiskSizeGb value is used to filter the Azure VM SKUs.
 - Init([Object] $KeyVault, [string] $SubnetId): This method is called by the constructors for setting HostPool properties.
 - GetAzAvdWorkSpaceName(): Gets the related Azure AVD WorkSpace Name. The naming convention is "ws-\<HostPool Name\>".
