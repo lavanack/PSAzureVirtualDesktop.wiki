@@ -85,3 +85,11 @@ The following Powershell functions are listed in the alphabetical order.
 - [Update-PsAvdSystemAssignedAzVM](Update-PsAvdSystemAssignedAzVM)
 - [Wait-PSSession](Wait-PSSession)
 - [Wait-PsAvdRunPowerShell](Wait-PsAvdRunPowerShell)
+
+### Helpers Scripts
+>
+>[!NOTE]
+The following Powershell scripts are listed in the alphabetical order.
+
+- [Set-AVDRegistryItemProperty.ps1](Set-AVDRegistryItemProperty.ps1)
+- [Set-FSLogixRegistryItemProperty.ps1](Set-FSLogixRegistryItemProperty.ps1)

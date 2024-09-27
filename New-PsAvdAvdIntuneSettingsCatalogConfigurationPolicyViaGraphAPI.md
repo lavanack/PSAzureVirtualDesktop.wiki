@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | **HostPoolStorageAccountName** | String | The The HostPool storage account name | |
 | **HostPoolName** | String | The HostPool name | |
-| **StorageEndpointSuffix** | String | The directory where to analyze the log files | core.windows.net |
+| **StorageEndpointSuffix** | String | The storage endpoint suffix | core.windows.net |
 
 ## Description
 
