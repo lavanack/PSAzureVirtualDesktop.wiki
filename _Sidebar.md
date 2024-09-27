@@ -4,6 +4,7 @@
 
 - [Entra ID](Entra-ID)
 - [Active Directory Domain Services](Active-Directory-Domain-Services)
+- [Hybrid](Hybrid)
 
 ## [HostPool PowerShell Classes and Enumerations](HostPool-PowerShell-Classes)
 
