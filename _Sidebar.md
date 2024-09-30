@@ -57,6 +57,7 @@ The following Powershell functions are listed in the alphabetical order.
 - [Expand-PsAvdMSIXImage](Expand-PsAvdMSIXImage)
 - [Get-AzVMCompute](Get-AzVMCompute)
 - [Get-CallerPreference](Get-CallerPreference)
+- [Get-GitFile](Get-GitFile)
 - [Get-MgGraphObject](Get-MgGraphObject)
 - [Get-ModuleBase](Get-ModuleBase)
 - [Get-PsAvdGroupPolicyDefinitionPresentationViaCmdlet](Get-PsAvdGroupPolicyDefinitionPresentationViaCmdlet)
