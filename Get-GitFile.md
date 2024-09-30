@@ -4,7 +4,7 @@
 
 | Parameter | DataType | Description | Default Value |
 | --- | --- | --- |--- |
-| **URI** | String | The Github repository URI | |
+| **URI** | String | The Github repository URI. This can be a valid URI staring with <https://api.github.com/repos/><organisation\>/\<repository\>, <https://www.github.com/\><organisation\>/\<repository\> or <https://github.com/\><organisation\>/\<repository\> | |
 | **FileRegExPattern** | String | The regular expression pattern to select the files we want ("\.vhdx?$" for instance to download all VHD and VHDX files)    | |
 | **Destination** | String | The destination location | |
 
