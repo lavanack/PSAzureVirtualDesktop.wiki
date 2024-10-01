@@ -55,6 +55,7 @@ The following Powershell functions are listed in the alphabetical order.
 - [Copy-PsAvdMSIXDemoAppAttachPackage](Copy-PsAvdMSIXDemoAppAttachPackage)
 - [Copy-PsAvdMSIXDemoPFXFile](Copy-PsAvdMSIXDemoPFXFile)
 - [Expand-PsAvdMSIXImage](Expand-PsAvdMSIXImage)
+- [Get-AzVMVirtualNetwork](Get-AzVMVirtualNetwork)
 - [Get-AzVMCompute](Get-AzVMCompute)
 - [Get-CallerPreference](Get-CallerPreference)
 - [Get-GitFile](Get-GitFile)
