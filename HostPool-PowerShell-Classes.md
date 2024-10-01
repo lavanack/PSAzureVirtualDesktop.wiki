@@ -112,7 +112,7 @@ The following properties are set by default and the following methods are called
     - SubnetId: The Id of the subnet used by the Domain Controller. This is programmatically determined by the constructor (The code has to be run from the Domain Controller).
   > [!NOTE]
   We'll use the same subnet for the session hosts in this POC (In a production environment using a dedicated subnet for the session hosts is recommended).
-  - Location: This value is set programmatically by determining the location of the Virtual Network used by the Domain Controller
+  - **Location: This value is programmatically set by determining the location of the Virtual Network used by the Domain Controller. All resources will be deployed in the same Azure location**
   - VMSIze: `Standard_D2s_v5`
   - VMNumberOfInstances: `3`
   - Spot: `$false` via the DisableSpotInstance() function
@@ -159,7 +159,7 @@ The following properties are set by default and the following methods are called
 - SetVMSourceImageId([string] $VMSourceImageId): Sets the Azure VM Source Image Id from an Azure Compute Gallery
 
 > [!IMPORTANT]
-> Except for the static Build* and Is* methods and the constructors, all the methods returns the HostPool object to allow chaining. For instance :
+> Except for the static Build*and Is* methods and the constructors, all the methods returns the HostPool object to allow chaining. For instance :
 >
 > ```PowerShell
 > $hostPool = [HostPool]::new($keyVault).SetVMNumberOfInstances(5).EnableIntune()
