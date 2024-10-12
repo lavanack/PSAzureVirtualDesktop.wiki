@@ -4,7 +4,7 @@
 
 | Parameter | DataType | Description | Default Value |
 | --- | --- | --- | --- |
-| **ComputerName** | String[] | The destination where to copy the AppAttach packages | |
+| **ComputerName** | String[] | The destination where to copy the certificate used to sign the MSIX packages | |
 
 ## Description
 

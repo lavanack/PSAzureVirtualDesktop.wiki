@@ -4,7 +4,7 @@
 
 | Parameter | DataType | Description | Default Value |
 | --- | --- | --- | --- |
-| **Destination** | String | The destination where to copy the AppAttach packages | |
+| **Destination** | String | The destination where to copy the MSIX AppAttach packages | |
 
 ## Description
 
