@@ -14,6 +14,7 @@ Please leave comments, feature requests, and bug reports in then
   - [Getting started](#getting-started)
   - [Change Log](#change-log)
   - [What's Next](#whats-next)
+  - [Notes](#notes)
 
 ## Getting started
 
@@ -40,3 +41,10 @@ A full list of changes in each version can be found in the [change log](https://
 ## What's Next
 
 A list of potential changes or evolutions can be found in the [What's next log](https://github.com/lavanack/PSAzureVirtualDesktop/blob/main/Whatsnext.md).
+
+## Notes
+
+> [!NOTE]
+> A check is done when loading the module to see if a newer version is available on [PowerShell Gallery](https://www.powershellgallery.com/). If a newer version is available, a message will be displayed in the console.
+>
+> This module uses some features available in the preview version of the [Az.DesktopVirtualization](<https://www.powershellgallery.com/packages/Az.DesktopVirtualization/>) module (v5.2.1+). If the 5.2.1-preview (or later) version is not installed, loading this module will automatically install it (or a higher version).
