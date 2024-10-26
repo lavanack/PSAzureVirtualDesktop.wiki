@@ -183,7 +183,7 @@ This class inherits from the [HostPool](#hostpool-powershell-class-base-class) P
 > MSIX and AppAttach can be used together (not on the same application. You can have two versions of the same applications with AppAttach but they can not be run at the same time. You can't have have two versions of the same applications with MSIX - more details [here](https://learn.microsoft.com/en-us/azure/virtual-desktop/app-attach-overview?pivots=app-attach)) **but not in this POC**. I choose to automatically disable one when you enable the other.
 >
 > I also choosed to implement AppAttach with only Active Directory Domain Services (AD DS) in this POC (It can also be implemented with Microsoft Entra ID as explained [here](https://learn.microsoft.com/en-us/azure/virtual-desktop/app-attach-overview?pivots=app-attach#identity-providers). MSIX supports only Active Directory Domain Services (AD DS).
-> 
+>
 > AppAttach applications can also be shared between HostPools as explained [here](https://learn.microsoft.com/en-us/azure/virtual-desktop/app-attach-overview?pivots=app-attach) but I choose to isolate them per HostPool (so also per Azure Resource Group) so every HostPool configuration is isolated.
 
 #### PooledHostPool PowerShell Class > Constructor
@@ -252,7 +252,7 @@ This class inherits from the HostPool PowerShell class and adds the following pr
 - HibernationEnabled: Boolean to indicate if the session hosts are hibernated when not in use (Default Value: `$false` - more details [here](https://learn.microsoft.com/en-us/azure/virtual-machines/hibernate-resume)).
 
 > [!NOTE]
->This setting is incompatible with Stop Intance VMs/Session Hosts.
+>This setting (HibernationEnabled) is incompatible with Stop Intance VMs/Session Hosts.
 
 #### PersonalHostPool PowerShell Class > Constructor
 
