@@ -180,7 +180,7 @@ This class inherits from the [HostPool](#hostpool-powershell-class-base-class) P
 - Index: Incremental index of the HostPool (Starting Value: `1`). Every time a PooledHostPool is created without specifiyng an Index (via the SetIndex method - implemented in the child classes), the index is incremented by 1.
 
 > [!NOTE]
-> MSIX and AppAttach can be used together (not on the same application. You can have two versions of the same applications with AppAttach but they can not be run at the same time. You can't have have two versions of the same applications with MSIX - more details [here](https://learn.microsoft.com/en-us/azure/virtual-desktop/app-attach-overview?pivots=app-attach)) **but not in this POC**. I choose to automatically disable one when you enable the other.
+> MSIX and AppAttach can be used together (not on the same application. You can have two versions of the same applications with AppAttach but they can not be run at the same time. You can't have have two versions of the same applications with MSIX - more details [here](https://learn.microsoft.com/en-us/azure/virtual-desktop/app-attach-overview?pivots=app-attach)) **but not in this POC**. I choose to automatically disable one when you enable the other (MSIX vs. AppAttach).
 >
 > I also choosed to implement AppAttach with only Active Directory Domain Services (AD DS) in this POC (It can also be implemented with Microsoft Entra ID as explained [here](https://learn.microsoft.com/en-us/azure/virtual-desktop/app-attach-overview?pivots=app-attach#identity-providers). MSIX supports only Active Directory Domain Services (AD DS).
 >
