@@ -6,7 +6,7 @@ None
 
 ## Description
 
-This script is used when the Azure VM is Microsoft Entra IS joinded nut not Intune managed.
+This script is used when the Azure VM is Microsoft Entra ID joined but not Intune managed.
 It sets the AVD related registry settings.
 
 ## Examples

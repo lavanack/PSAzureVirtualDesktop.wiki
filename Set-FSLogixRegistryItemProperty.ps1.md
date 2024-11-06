@@ -7,7 +7,7 @@
 
 ## Description
 
-This script is used when the Azure VM is Microsoft Entra IS joinded nut not Intune managed.
+This script is used when the Azure VM is Microsoft Entra IS joined but not Intune managed.
 It sets the FSLogix related registry settings.
 
 ## Examples
