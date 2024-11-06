@@ -8,7 +8,7 @@
 
 ## Description
 
-This function copies the certificate file(s) (*.pfx) from <https://github.com/lavanack/laurentvanacker.com/tree/master/Azure/Azure%20Virtual%20Desktop/MSIX/MSIX> used to sign the MSIX AppAttach packages to the given Azure Virtual Desktop hostpool session hosts.
+This function copies the certificate file(s) (*.pfx) from <https://github.com/lavanack/laurentvanacker.com/tree/master/Azure/Azure%20Virtual%20Desktop/MSIX/MSIX> used to sign the MSIX App Attach packages to the given Azure Virtual Desktop hostpool session hosts.
 
 ## Examples
 

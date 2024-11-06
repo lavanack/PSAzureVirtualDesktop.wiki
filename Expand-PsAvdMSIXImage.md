@@ -4,7 +4,7 @@
 
 | Parameter | DataType | Description | Default Value |
 | --- | --- | --- | --- |
-| **HostPoolName** | String | The HostPool Name for which you want to deploy the MSIX AppAttach package | |
+| **HostPoolName** | String | The HostPool Name for which you want to deploy the MSIX App Attach package | |
 | **ResourceGroupName** | String | The HostPool resource group name | |
 | **Uri** | String | The URI on the Storage Account of the MSIX image VHD/VHDX file | |
 

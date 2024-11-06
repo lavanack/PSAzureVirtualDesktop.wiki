@@ -176,15 +176,15 @@ This class inherits from the [HostPool](#hostpool-powershell-class-base-class) P
 - MaxSessionLimit: Maximum number of sessions per user (Default Value: `5`)
 - FSLogix: Boolean to indicate if FSLogix is enabled (Default Value: `$true`)
 - MSIX: Boolean to indicate if MSIX App Attach is enabled (Default Value: `$true`)
-- AppAttach: Boolean to indicate if App Attach is enabled (Default Value: `$false`)
+- AppAttach: Boolean to indicate if Azure App Attach is enabled (Default Value: `$false`)
 - Index: Incremental index of the HostPool (Starting Value: `1`). Every time a PooledHostPool is created without specifiyng an Index (via the SetIndex method - implemented in the child classes), the index is incremented by 1.
 
 > [!NOTE]
-> MSIX and AppAttach can be used together (not on the same application. You can have two versions of the same applications with AppAttach but they can not be run at the same time. You can't have have two versions of the same applications with MSIX - more details [here](https://learn.microsoft.com/en-us/azure/virtual-desktop/app-attach-overview?pivots=app-attach)) **but not in this POC**. I choose to automatically disable one when you enable the other (MSIX vs. AppAttach).
+> MSIX App Attach and Azure App Attach can be used together (not on the same application. You can have two versions of the same applications with Azure App Attach but they can not be run at the same time. You can't have have two versions of the same applications with MSIX - more details [here](https://learn.microsoft.com/en-us/azure/virtual-desktop/app-attach-overview?pivots=app-attach)) **but not in this POC**. I choose to automatically disable one when you enable the other (MSIX App Attach vs. Azure App Attach).
 >
-> I also choosed to implement AppAttach with only Active Directory Domain Services (AD DS) in this POC (It can also be implemented with Microsoft Entra ID as explained [here](https://learn.microsoft.com/en-us/azure/virtual-desktop/app-attach-overview?pivots=app-attach#identity-providers). MSIX supports only Active Directory Domain Services (AD DS).
+> I also choosed to implement Azure App Attach with only Active Directory Domain Services (AD DS) in this POC (It can also be implemented with Microsoft Entra ID as explained [here](https://learn.microsoft.com/en-us/azure/virtual-desktop/app-attach-overview?pivots=app-attach#identity-providers). MSIX supports only Active Directory Domain Services (AD DS).
 >
-> AppAttach applications can also be shared between HostPools as explained [here](https://learn.microsoft.com/en-us/azure/virtual-desktop/app-attach-overview?pivots=app-attach) but I choose to isolate them per HostPool (so also per Azure Resource Group) so every HostPool configuration is isolated.
+> Azure App Attach applications can also be shared between HostPools as explained [here](https://learn.microsoft.com/en-us/azure/virtual-desktop/app-attach-overview?pivots=app-attach) but I choose to isolate them per HostPool (so also per Azure Resource Group) so every HostPool configuration is isolated.
 
 #### PooledHostPool PowerShell Class > Constructor
 
@@ -222,10 +222,10 @@ The following properties are set by default and the following methods are called
 - SetMaxSessionLimit([uint16] $MaxSessionLimit): Sets the maximum number user sessions per host pool
 - DisableFSLogix(): Disables FSLogix for the HostPool
 - EnableFSLogix(): Enables FSLogix for the HostPool
-- DisableMSIX(): Disables MSIX for the HostPool
-- EnableMSIX(): Enables MSIX for the HostPool (and disables AppAttach)
-- DisableAppAttach(): Disables AppAttach for the HostPool
-- EnableAppAttach(): Enables AppAttach for the HostPool (and disables MSIX)
+- DisableMSIX(): Disables MSIX App Attach for the HostPool
+- EnableMSIX(): Enables MSIX App Attach for the HostPool (and disables Azure App Attach)
+- DisableAppAttach(): Disables Azure App Attach for the HostPool
+- EnableAppAttach(): Enables Azure App Attach for the HostPool (and disables MSIX)
 - SetIdentityProvider([IdentityProvider] $IdentityProvider): Sets the identity provider for the HostPool (Active Directory or Microsoft Entra ID). If the session host are Microsoft Entra ID joined, the MSIX feature is disabled (not compatible as explained [here](https://learn.microsoft.com/en-us/azure/virtual-desktop/app-attach-overview?pivots=msix-app-attach#identity-providers))Overwrites the parent method.
 - RefreshNames() : Refresh the Name and NamePrefix properties based on the properties of the child class.
 
