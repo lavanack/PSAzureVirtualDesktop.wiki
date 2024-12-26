@@ -1,6 +1,6 @@
 # Welcome to the PSAzureVirtualDesktop wiki
 
-<sup>*PSAzureVirtualDesktop v1.0.1*</sup>
+<sup>*PSAzureVirtualDesktop v1.0.6*</sup>
 
 Here you'll find all the information you need to use the PSAzureVirtualDesktop Powershell module, including details on available PowerShell classes and functions, current capabilities, and known issues, as well as information to help you deploy a proof of desktop Azure virtual. Concept thanks to PSAzureVirtualDesktop.
 
@@ -46,5 +46,7 @@ A list of potential changes or evolutions can be found in the [What's next log](
 
 > [!NOTE]
 > A check is done when loading the module to see if a newer version is available on [PowerShell Gallery](https://www.powershellgallery.com/). If a newer version is available, a message will be displayed in the console.
+<!---
 >
 > This module uses some features available in the preview version of the [Az.DesktopVirtualization](<https://www.powershellgallery.com/packages/Az.DesktopVirtualization/>) module (v5.2.1+). If the 5.2.1-preview (or later) version is not installed, loading this module will automatically install it (or a higher version).
+-->
