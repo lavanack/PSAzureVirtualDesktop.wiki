@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | **Location** | String | The Azure location to use for the ResourceGroup and the Log Analytics Workspace | |
 | **HostPool** | HostPool[] | The HostPool instances (From the `HostPool` PowerShell class). | |
-| **PassThru** | HostPool[] | Returns a process object for each process that the cmdlet started. By default, this cmdlet doesn't generate any output  | |
+| **PassThru** | | Returns a process object for each process that the cmdlet started. By default, this cmdlet doesn't generate any output  | |
 
 ## Description
 
