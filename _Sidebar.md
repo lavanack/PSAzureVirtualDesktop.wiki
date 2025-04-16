@@ -33,6 +33,7 @@ The following Powershell functions are listed in the alphabetical order.
 - [New-PsAvdHostPoolBackup](New-PsAvdHostPoolBackup)
 - [New-PsAvdHostPoolSessionHostCredentialKeyVault](New-PsAvdHostPoolSessionHostCredentialKeyVault)
 - [New-PsAvdHostPoolSetup](New-PsAvdHostPoolSetup)
+- [New-PsAvdPrivateEndpointSetup](New-PsAvdPrivateEndpointSetup)
 - [New-PsAvdRdcMan](New-PsAvdRdcMan)
 - [New-PsAvdScalingPlan](New-PsAvdScalingPlan)
 - [Register-PsAvdRequiredResourceProvider](Register-PsAvdRequiredResourceProvider)
