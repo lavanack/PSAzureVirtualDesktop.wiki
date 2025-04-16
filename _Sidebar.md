@@ -25,7 +25,7 @@ The following Powershell functions are listed in the alphabetical order.
 - [Connect-PsAvdAzure](Connect-PsAvdAzure)
 - [Get-PsAvdFSLogixProfileShare](Get-PsAvdFSLogixProfileShare)
 - [Get-PsAvdLatestOperationalInsightsData](Install-PsAvdFSLogixGpoSettings)
-- [Get-PsAvdMSIXProfileShare](Get-PsAvdMSIXProfileShare)
+- [Get-PsAvdAppAttachProfileShare](Get-PsAvdAppAttachProfileShare)
 - [Install-PsAvdAvdGpoSettings](Install-PsAvdAvdGpoSettings)
 - [Install-PsAvdFSLogixGpoSettings](Install-PsAvdFSLogixGpoSettings)
 - [Invoke-PsAvdErrorLogFilePester](Invoke-PsAvdErrorLogFilePester)

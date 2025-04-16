@@ -1,4 +1,4 @@
-# Get-PsAvdMSIXProfileShare
+# Get-PsAvdAppAttachProfileShare
 
 ## Parameters
 
@@ -15,5 +15,5 @@ This function opens a Windows Explorer instance for each MSIX File Share configu
 ### Example 1
 
 ```powershell
-Get-PsAvdMSIXProfileShare -HostPool $HostPools
+Get-PsAvdAppAttachProfileShare -HostPool $HostPools
 ```
