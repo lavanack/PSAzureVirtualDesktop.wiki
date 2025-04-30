@@ -4,7 +4,10 @@
 
 | Parameter | DataType | Description | Default Value |
 | --- | --- | --- | --- |
-| **ComputerName** | String[] | The destination where to copy the certificate used to sign the MSIX packages | |
+| **Source** | String | The source enumeration (either 'GitHub' or 'WebSite') | |
+| **ComputerName** | String[] | The destination VM where to copy the certificate used to sign the MSIX packages | |
+| **Credential** | System.Management.Automation.PSCredential | The optional credential for connecting to the AVD session host(s) | |
+| **SecurePassword** | StrSystem.Security.SecureString | The password for proectecting the Private Key of the certificate to import | |
 
 ## Description
 

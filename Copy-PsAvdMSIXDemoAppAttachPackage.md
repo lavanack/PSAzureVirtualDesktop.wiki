@@ -4,6 +4,7 @@
 
 | Parameter | DataType | Description | Default Value |
 | --- | --- | --- | --- |
+| **Source** | String | The source enumeration (either 'GitHub' or 'WebSite') | |
 | **Destination** | String | The destination where to copy the MSIX App Attach packages | |
 
 ## Description
