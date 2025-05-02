@@ -5,7 +5,8 @@
 | Parameter | DataType | Description | Default Value |
 | --- | --- | --- | --- |
 | **ComputerName** | String[] | The destination VM where to copy the logon script(s) | |
-| **Destination** | String | The destination path where to copy the copy the logon script(s) | |
+| **Source** | String | The source path from which to copy  the logon script(s) | |
+| **Destination** | String | The destination path where to copy the logon script(s) | |
 | **Credential** | System.Management.Automation.PSCredential | The optional credential for connecting to the AVD session host(s) | |
 
 ## Description
