@@ -95,7 +95,7 @@ This is the Base class for the PooledHostPool and PersonalHostPool PowerShell cl
 - VMSourceImageId: Azure VM Source Image Id from an Azure Compute Gallery
 - LoadBalancerType for the HostPool Balancer Type. The value is set by the child classes.
 - DiffDiskPlacement for the HostPool OS Ephemeral Disk Placement if any. The default value is `None` (from the [DiffDiskPlacement](#diffdiskplacement) enum)
-- AzLocationShortNameHT: This static member is a hashtable that maps Azure Location to a 2 or 3-letter Azure location code. It is used to generate the HostPool Name based on the Azure Location. This hashtable is set (via the hidden static BuildAzureLocationSortNameHashtable method) during the first instanciation of an object of the HostPool class. The Key is the Azure Location name (in one word) and the Value is an object with some properties including the Azure location shortname.
+- AzLocationShortNameHT: This static member is a hashtable that maps Azure Location to a 2 or 3-letter Azure location code. It is used to generate the HostPool Name based on the Azure Location. This hashtable is set (via the hidden static BuildAzureLocationShortNameHashtable method) during the first instanciation of an object of the HostPool class. The Key is the Azure Location name (in one word) and the Value is an object with some properties including the Azure location shortname.
 - AzEphemeralOsDiskSkuHT: This static member is a hashtable that maps an Azure location to the Ephemeral OS Disk SKUs allowed in this Azure location. This hashtable is set (via the hidden static BuildAzureEphemeralOsDiskSkuHashtable method) during the first instanciation of an object of the HostPool class. The Key is the Azure Location and the Value is the Azure VM SKUs in this location enabling for a such feature (The VMProfileOsdiskSizeGb is considered for listing the Azure VM SKUs).
 - VMProfileOsdiskSizeGb: This static member is the size of the OS disk in GB (Default Value: `127`)
 - UseKeyVaultForStorageAccountKey_: This static member is a boolean to indicate if the Storage Account Key is stored in the KeyVault. The default value is `$false`. Is mainly for internal MCAPS Microsoft subscription and to be compliant with the Secure Future Initiative (SFI) applied in September 2024 (when setting the value to `$true`).
@@ -117,6 +117,7 @@ The following properties are set by default and the following methods are called
   - VMNumberOfInstances: `3`
   - Spot: `$false` via the DisableSpotInstance() function
   - Intune: `$false` via the DisableIntune() function
+  - SSO: `$false` via the DisableSSO() function
   - ScalingPlan: `$false` via the DisableScalingPlan() function
   - KeyVault: Contsructor parameter
   - IdentityProvider: `[IdentityProvider]::ActiveDirectory`
@@ -126,7 +127,7 @@ The following properties are set by default and the following methods are called
 
 #### HostPool PowerShell Class > Methods
 
-- BuildAzureLocationSortNameHashtable(): This static method builds the AzLocationShortNameHT hashtable that maps Azure Location to a 3 or 4-letter Azure location code. It is used to generate the HostPool Name and NamePrefix based on the Azure Location.
+- BuildAzureLocationShortNameHashtable(): This static method builds the AzLocationShortNameHT hashtable that maps Azure Location to a 3 or 4-letter Azure location code. It is used to generate the HostPool Name and NamePrefix based on the Azure Location.
 - BuildAzureEphemeralOsDiskSkuHashtable([String] $Location, [uint16]$OSImageSizeInGB): This static method builds the AzEphemeralOsDiskSkuHT hashtable that maps Azure Location to a list of Azure VM SKUs in this location enabling for a such feature (The OSImageSizeInGB is considered for listing the Azure VM SKUs).
 - UseKeyVaultForStorageAccountKey(): This static method sets the UseKeyVaultForStorageAccountKey_ property to `$true` to store the Storage Account Key in the KeyVault.
 - UseKeyVaultForStorageAccountKey([boolean] $UseKeyVaultForStorageAccountKey): This static method sets the UseKeyVaultForStorageAccountKey_ property to the value of the specified parameter.
@@ -139,9 +140,10 @@ The following properties are set by default and the following methods are called
 - GetResourceGroupName(): Gets the related Azure resource group name. The naming convention is "rg-\<HostPool Name\>".
 - GetKeyVaultName(): Gets the related Azure key vault name. The naming convention is "kv-\<HostPool Name\>".
 - SetVMNumberOfInstances([uint16] $VMNumberOfInstances): Set the number of VMs in the HostPool
+- DisableSSO(): Disable Single-Sign One (SSO) for the session hosts
+- EnableSSO(): Enable Single-Sign One (SSO) for the session hosts
 - DisableIntune(): Disable Intune registration for the session hosts
 - EnableIntune(): Enable Intune registration for the session hosts
-- IsIntuneEnrolled(): Check if the session hosts are registered as Intune devices (returns a boolean value)
 - DisableScalingPlan(): Disable the Scaling Plan for the HostPool
 - EnableScalingPlan(): Enable the Scaling Plan for the HostPool
 - DisableSpotInstance(): Disable Spot VMs for the session hosts
