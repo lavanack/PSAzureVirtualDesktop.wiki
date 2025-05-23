@@ -83,6 +83,7 @@ The following Powershell functions are listed in the alphabetical order.
 - [New-PsAvdIntuneSettingsCatalogConfigurationPolicySettingsViaGraphAPI](New-PsAvdIntuneSettingsCatalogConfigurationPolicySettingsViaGraphAPI)
 - [New-PsAvdMFAForAllUsersConditionalAccessPolicy](New-PsAvdMFAForAllUsersConditionalAccessPolicy)
 - [New-PsAvdNoMFAUserEntraIDGroup](New-PsAvdNoMFAUserEntraIDGroup)
+- [New-PsAvdOneDriveIntuneSettingsCatalogConfigurationPolicyViaGraphAPI](New-PsAvdOneDriveIntuneSettingsCatalogConfigurationPolicyViaGraphAPI)
 - [New-PsAvdPersonalHostPoolSetup](New-PsAvdPersonalHostPoolSetup)
 - [New-PsAvdPooledHostPoolSetup](New-PsAvdPooledHostPoolSetup)
 - [New-PsAvdSessionHost](New-PsAvdSessionHost)
