@@ -34,6 +34,8 @@ To confirm installation, run the below command:
 Get-Module PSAzureVirtualDesktop -ListAvailable
 ```
 
+You can find an example implementation [here](https://github.com/lavanack/laurentvanacker.com/tree/master/Azure/Azure%20Virtual%20Desktop/Setup)
+
 ## Change Log
 
 A full list of changes in each version can be found in the [change log](https://github.com/lavanack/PSAzureVirtualDesktop/blob/main/CHANGELOG.md).
