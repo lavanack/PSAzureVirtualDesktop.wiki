@@ -146,6 +146,10 @@ The following properties are set by default and the following methods are called
 - EnableIntune(): Enable Intune registration for the session hosts
 - DisableScalingPlan(): Disable the Scaling Plan for the HostPool
 - EnableScalingPlan(): Enable the Scaling Plan for the HostPool
+- DisableWatermarking(): Disable the Watermarking for the HostPool
+- EnableWatermarking(): Enable the Watermarking for the HostPool
+- DisablePrivateEndpoint(): Disable the PrivateEndpoint for the HostPool
+- EnablePrivateEndpoint([string[]] $PrivateEndpointSubnetId): Enable the PrivateEndpoint for the HostPool
 - DisableSpotInstance(): Disable Spot VMs for the session hosts
 - EnableSpotInstance(): Enable Spot VMs for the session hosts
 - DisableEphemeralOSDisk(): Disable the OS Ephemeral Disk for the session hosts
