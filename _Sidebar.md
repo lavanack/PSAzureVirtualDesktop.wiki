@@ -90,6 +90,7 @@ The following Powershell functions are listed in the alphabetical order.
 - [New-RandomPassword](New-RandomPassword)
 - [Remove-PsAvdIntuneItemViaCmdlet](Remove-PsAvdIntuneItemViaCmdlet)
 - [Remove-PsAvdIntuneItemViaGraphAPI](Remove-PsAvdIntuneItemViaGraphAPI)
+- [Remove-SSO](Remove-SSO)
 - [Set-AdminConsent](Set-AdminConsent)
 - [Set-PsAvdGPRegistryValue](Set-PsAvdGPRegistryValue)
 - [Sync-PsAvdIntuneSessionHostViaCmdlet](Sync-PsAvdIntuneSessionHostViaCmdlet)
